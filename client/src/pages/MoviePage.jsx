@@ -114,7 +114,7 @@ export default function MoviePage({ loggedInUser, setLoggedInUser }) {
         // TODO 24: 
         // Send DELETE /api/watchlist/:imdbID with credentials: "include". 
         // After a successful response, call fetchWatchlist() again. 
-        const response = await fetch(`http://localhost:3001/api/watchlist/${imdbID}`, {
+        const response = await fetch(`/api/watchlist/${imdbID}`, {
             method: "DELETE",
             credentials: "include"
         });
