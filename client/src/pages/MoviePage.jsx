@@ -56,7 +56,7 @@ export default function MoviePage({ loggedInUser, setLoggedInUser }) {
         // TODO 21: 
         // Send GET /api/watchlist with credentials: "include". 
         // If response.ok is true, save the returned array in watchlist state. 
-        const response = await fetch("http://localhost:3001/api/watchlist", {
+        const response = await fetch("/api/watchlist", {
             method: "GET",
             headers: { "Content-Type": "application/json" },
             credentials: "include"
@@ -77,7 +77,7 @@ export default function MoviePage({ loggedInUser, setLoggedInUser }) {
         // 1. setLoggedInUser(null) 
         // 2. setWatchlist([]) 
         // 3. navigate("/") 
-        const response = await fetch("http://localhost:3001/api/logout", {
+        const response = await fetch("/api/logout", {
             method: "POST",
             headers: { "Content-Type": "application/json" },
             credentials: "include"
@@ -97,7 +97,7 @@ export default function MoviePage({ loggedInUser, setLoggedInUser }) {
         // Send POST /api/watchlist with JSON movie data. 
         // Include headers and credentials: "include". 
         // After a successful response, call fetchWatchlist() again.
-        const response = await fetch("http://localhost:3001/api/watchlist", {
+        const response = await fetch("/api/watchlist", {
             method: "POST",
             headers: { "Content-Type": "application/json" },
             credentials: "include",
